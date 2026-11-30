@@ -111,6 +111,7 @@ protects against severe illness.
 vaccine, and why?
 
 # [Your turn](https://nextstrain.org/seasonal-flu/h3n2/ha/12y?d=tree,frequencies&p=full)
+
 What you learned
 
 Influenza A(H3N2) changes constantly. Its error-prone polymerase introduces new mutations every time the genome is copied.
@@ -119,7 +120,6 @@ Escape variants spread, so clades rise and fall over a few years, giving the H3N
 Because the virus keeps drifting, scientists track it around the world and update the flu vaccine every year to match the clades most likely to circulate next.
 
 Use the links on the right to explore the data yourself, then answer the final question on your worksheet.
-
 ```auspiceMainDisplayMarkdown
 ## Your turn
 
