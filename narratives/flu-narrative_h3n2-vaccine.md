@@ -1,7 +1,7 @@
 ---
 title: "Why a new flu shot every year? Tracking influenza A(H3N2) evolution"
 authors: "Caroline Vermilya"
-date: "2026-11-25"
+date: "2026-11-29"
 dataset: "https://nextstrain.org/seasonal-flu/h3n2/ha/12y?d=tree&p=full"
 abstract: "
 A guided tour of real influenza A(H3N2) genome data for Micro:2157 General Microbiology.
